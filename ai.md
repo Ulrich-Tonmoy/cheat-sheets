@@ -40,6 +40,7 @@
   15. [Ora AI](https://ora.ai/)
   16. [GPT4ALL](https://gpt4all.io/)
   17. [Quora Poe](https://poe.com/)
+  18. [Whizi](https://whizi.io/) GPT, Claude, Gemini, Grok and 280+ models in one app
 
 - ## AI Code Reviewer
   1. [CodeRabbit](https://www.coderabbit.ai/)
