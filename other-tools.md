@@ -507,6 +507,7 @@ Create a new folder on your Windows Desktop (or in any other folder that you mig
 56. [ZAP](https://www.zaproxy.org/)
 57. [john](https://github.com/openwall/john)
 58. [aircrack-ng](https://github.com/aircrack-ng/aircrack-ng)
+59. [UserSearch](https://usersearch.com/) - Username, email and phone OSINT with integrated premium data sources. Some username checks need no account; full access requires an account and premium data is paid.
 
 # Embedded
 
