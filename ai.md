@@ -176,6 +176,7 @@
   9. [sadtalker (replicate)](https://replicate.com/cjwbw/sadtalker)
   10. [runwayml](https://runwayml.com/)
   11. [DeepBrain](https://www.deepbrain.io/features/text-to-speech)
+  12. [SpokesX](https://www.spokesx.com/) - AI spokesperson video creation workspace with reusable AI actors and review workflows; 10 browser planning calculators at [/tools](https://www.spokesx.com/tools) need no account, while video generation is paid.
 
 - ## Voice Gen
   1. [voicebox](https://github.com/jamiepine/voicebox)
