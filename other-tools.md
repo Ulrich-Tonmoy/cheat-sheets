@@ -19,7 +19,7 @@
 - [Git](https://git-scm.com/downloads) - [GitHub Desktop](https://github.com/desktop/desktop) - [GitButler](https://github.com/gitbutlerapp/gitbutler) - [gitru](https://github.com/ruru-m07/gitru) - [PowerToys](https://github.com/microsoft/PowerToys) - [Vulkan](https://vulkan.lunarg.com/)
 - [Zen](https://www.zen-browser.app/) - [Helium](https://helium.computer/) - [Brave](https://brave.com/) - [Floorp](https://floorp.app/) - [Ladybird](https://ladybird.org/) - [Cromite](https://github.com/uazo/cromite) - [Orion](https://orionbrowser.com/)
 - [Vivaldi](https://vivaldi.com/) - [Yandex](https://browser.yandex.com/) - [Waterfox](https://www.waterfox.com/) - [LibreWolf](https://librewolf.net/) - [Flow](https://flow-browser.com/) - [Opera](https://www.opera.com/)
-- [i2pd](https://i2pd.website/) - [Tor](https://www.torproject.org/) - [Mullvad](https://mullvad.net/en/browser) - [Servo](https://servo.org/) - [Firefox](https://www.mozilla.org/en-US/firefox/new/) - [Chrome](https://www.google.com/chrome/)
+- [ardia](https://github.com/ardia-browser/ardia) - [i2pd](https://i2pd.website/) - [Tor](https://www.torproject.org/) - [Mullvad](https://mullvad.net/en/browser) - [Servo](https://servo.org/) - [Firefox](https://www.mozilla.org/en-US/firefox/new/) - [Chrome](https://www.google.com/chrome/)
 
 - ## MS 365
 - [Microsoft Activation Scripts](https://massgrave.dev/)
