@@ -70,7 +70,7 @@
 
 - ## AI App Builders — Web
   1. [v0](https://v0.dev/) - [Lovable](https://lovable.dev/) - [Bolt](https://bolt.new/) - [Replit](https://replit.com/)
-  2. [Dactyl](https://dactyl.dev/) - [Rork](https://rork.app/) - [a0](https://a0.dev/) - [Kiki](https://www.kiki.dev/)
+  2. [Rork](https://rork.app/) - [a0](https://a0.dev/) - [Kiki](https://www.kiki.dev/)
   3. [Google AI Studio](https://aistudio.google.com/) - [Stitch](https://stitch.withgoogle.com/)
   4. [Atoms](https://atoms.dev/)
   5. [Meku](https://meku.dev/) - [Capacity](https://capacity.so/) - [Trickle](https://trickle.so/)
