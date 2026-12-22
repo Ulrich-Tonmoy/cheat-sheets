@@ -162,6 +162,7 @@
   29. [cadcraft](https://github.com/storytold/cadcraft)
 
 - ## Online 3d Modeling APP
+  0. [humanoit](https://github.com/azakhary/humanoit)
   1. [sculptfab](https://labs.sketchfab.com/sculptfab/)
   2. [eztree](https://www.eztree.dev/)
   3. [spline](https://spline.design/)
