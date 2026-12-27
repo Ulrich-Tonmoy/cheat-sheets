@@ -96,6 +96,13 @@
   14. [Augment Code](https://www.augmentcode.com/)
   15. [PearAI](https://trypear.ai/)
 
+- ## Desktop Controls
+  1. [freefall](https://github.com/walidboulanouar/freefall)
+  2. [opensky](https://github.com/saadkamal/opensky)
+  3. [Agent-S](https://github.com/simular-ai/Agent-S)
+  4. [DeskDive](https://github.com/lymvista/DeskDive)
+  5. [OpenUltron](https://github.com/codeWithNitish01/OpenUltron)
+
 - ## AI Assistant
   1. [Pewdiepie Odysseus](https://github.com/pewdiepie-archdaemon/odysseus)
   2. [OpenClaw](https://github.com/openclaw/openclaw)
