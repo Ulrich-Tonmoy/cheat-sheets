@@ -1078,7 +1078,7 @@
     3. [yazap](https://github.com/prajwalch/yazap)
 - ### Rust
   - GUI
-    1. [gpui-kit](https://github.com/longbridge/gpui-kit) - [gpui-rsx](https://github.com/wsafight/gpui-rsx)
+    1. [gpui](https://github.com/zed-industries/gpui) - [gpui-kit](https://github.com/longbridge/gpui-kit) - [gpui-rsx](https://github.com/wsafight/gpui-rsx)
     2. [rune](https://github.com/anomalyco/rune)
     3. [EGUI](https://github.com/emilk/egui)
     4. [Floem](https://github.com/lapce/floem)
