@@ -47,6 +47,7 @@
   3. [Graphite](https://graphite.com/)
   4. [Qodo](https://www.qodo.ai/)
   5. [strix](https://github.com/usestrix/strix) AI penetration testing tool.
+  6. [Depot Review Agents](https://depot.dev/docs/review-agents/overview) Runs your own review prompt in a sandbox, where it can build and test the change.
 
 - ## AI Skills & Context
   1. [Skills](https://www.skills.sh/)
